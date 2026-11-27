@@ -1,0 +1,44 @@
+Started: 2026-11-27T13:22:04.3033765+08:00
+Project: D:\大肥鱼专用\AutoGraphForge 图燃烧数与 Slater 数上界猜想\Lean形式化验证\结构性加强
+mathlib: fabf563a7c95a166b8d7b6efca11c8b4dc9d911f
+Lean (version 4.31.0, x86_64-w64-windows-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+Archive-to-Lean cross-check: all 29 rows match in order.
+Source SHA256: Refutation.lean 9ff1f22eed3ead22c26f7ed7dad633bd8c9beaaa1265f35cf792cf9c8d489179
+Compiling Refutation (-DwarningAsError=true)
+'GraphBurningAudit.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean Refutation exit 0
+Source SHA256: FullStatement.lean a40187cd0e20e9ada883f0d47aaffb638b55be3c9a8e7b19fc29579e9afd98cf
+Compiling FullStatement (-DwarningAsError=true)
+'GraphBurningAudit.original_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean FullStatement exit 0
+Source SHA256: Audit.lean 72d335a1212f87c1a90a8d2fe1ec325eed5e321cfcd2dc3493bde158fe6e3cec
+Compiling Audit (-DwarningAsError=true)
+def GraphBurningAudit.OriginalConjecture.{u} : Prop :=
+∀ (V : Type u) [inst : Fintype V] (G : SimpleGraph V),
+  2 ≤ Fintype.card V ∧ G.Connected → burningNumber G ≤ slaterNumber G + 1
+original_in_full : ¬∀ (V : Type u_1) [inst : Fintype V] (G : SimpleGraph V),
+    2 ≤ Fintype.card V ∧ G.Connected → burningNumber G ≤ slaterNumber G + 1
+'GraphBurningAudit.exact_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphBurningAudit.witness_matches_archive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphBurningAudit.original_in_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean Audit exit 0
+Source SHA256: Structural.lean 17c4a2f66292c8f4fbec0f17394a581f38922fadcb0184cb97d2797427fce753
+Compiling Structural (-DwarningAsError=true)
+family_unbounded : ∀ (K : ℕ),
+  ∃ n, (2 ≤ Fintype.card (Vtx n) ∧ (family n).Connected) ∧ slaterNumber (family n) = 2 ∧ K < burningNumber (family n)
+no_slater_function_bound : ¬∃ f,
+    ∀ (V : Type u_1) [inst : Fintype V] (G : SimpleGraph V),
+      2 ≤ Fintype.card V ∧ G.Connected → burningNumber G ≤ f (slaterNumber G)
+'GraphBurningAudit.Structural.family_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphBurningAudit.Structural.no_slater_function_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean Structural exit 0
+replaying Refutation
+leanchecker Refutation exit 0
+replaying FullStatement
+leanchecker FullStatement exit 0
+replaying Audit
+leanchecker Audit exit 0
+replaying Structural
+leanchecker Structural exit 0
+Completed: 2026-11-27T13:23:21.3400507+08:00
+PASS: all four source files compiled and each resulting module was replayed.

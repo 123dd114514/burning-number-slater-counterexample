@@ -1,0 +1,119 @@
+{
+  "graph": "K7 plus an eight-edge pendant path",
+  "n": 15,
+  "edges": 29,
+  "degree_sequence": [
+    7,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+  ],
+  "slater": 2,
+  "burning_number": 4,
+  "conjectured_upper_bound": 3,
+  "diameter": 9,
+  "isometric_path": [
+    "c1",
+    "c0",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6",
+    "v7",
+    "v8"
+  ],
+  "exhaustive_search": [
+    {
+      "round": 1,
+      "distinct_states": 15,
+      "max_burned": 1,
+      "can_burn_all": false
+    },
+    {
+      "round": 2,
+      "distinct_states": 114,
+      "max_burned": 9,
+      "can_burn_all": false
+    },
+    {
+      "round": 3,
+      "distinct_states": 292,
+      "max_burned": 14,
+      "can_burn_all": false
+    },
+    {
+      "round": 4,
+      "distinct_states": 148,
+      "max_burned": 15,
+      "can_burn_all": true
+    }
+  ],
+  "burning_sequence": [
+    "c0",
+    "v4",
+    "v6",
+    "v8"
+  ],
+  "burned_after_each_round": [
+    [
+      "c0"
+    ],
+    [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "v1",
+      "v4"
+    ],
+    [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ],
+    [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6",
+      "v7",
+      "v8"
+    ]
+  ],
+  "edge_list_sha256": "1ec121cfaed9743d613a7caa3b5398965a6dd9b750125d0493a95350cc686e3d"
+}

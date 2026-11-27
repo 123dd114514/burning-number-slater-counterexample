@@ -1,0 +1,22 @@
+ℹ [963/967] Replayed Refutation
+info: Refutation.lean:256:0: 'GraphBurningAudit.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [964/967] Replayed FullStatement
+info: FullStatement.lean:82:0: 'GraphBurningAudit.original_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [965/967] Replayed Audit
+info: Audit.lean:31:0: def GraphBurningAudit.OriginalConjecture.{u} : Prop :=
+∀ (V : Type u) [inst : Fintype V] (G : SimpleGraph V),
+  2 ≤ Fintype.card V ∧ G.Connected → burningNumber G ≤ slaterNumber G + 1
+info: Audit.lean:32:0: original_in_full : ¬∀ (V : Type u_1) [inst : Fintype V] (G : SimpleGraph V),
+    2 ≤ Fintype.card V ∧ G.Connected → burningNumber G ≤ slaterNumber G + 1
+info: Audit.lean:33:0: 'GraphBurningAudit.exact_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:34:0: 'GraphBurningAudit.witness_matches_archive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:35:0: 'GraphBurningAudit.original_in_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [966/967] Built Structural (7.5s)
+info: Structural.lean:248:0: family_unbounded : ∀ (K : ℕ),
+  ∃ n, (2 ≤ Fintype.card (Vtx n) ∧ (family n).Connected) ∧ slaterNumber (family n) = 2 ∧ K < burningNumber (family n)
+info: Structural.lean:249:0: no_slater_function_bound : ¬∃ f,
+    ∀ (V : Type u_1) [inst : Fintype V] (G : SimpleGraph V),
+      2 ≤ Fintype.card V ∧ G.Connected → burningNumber G ≤ f (slaterNumber G)
+info: Structural.lean:250:0: 'GraphBurningAudit.Structural.family_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Structural.lean:251:0: 'GraphBurningAudit.Structural.no_slater_function_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (967 jobs).

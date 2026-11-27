@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fe71fb58",
+    "statement": "((nontrivial) ∧ (connected)) ⇒ burning_number ≤ (slater + 1)",
+    "status": "proposed"
+  },
+  {
+    "id": "de34b0ca",
+    "statement": "((nontrivial) ∧ (connected)) ⇒ (burning_number + -1) ≤ slater",
+    "status": "proposed"
+  }
+]

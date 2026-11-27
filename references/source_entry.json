@@ -1,0 +1,49 @@
+{
+  "repository": "https://github.com/JanPastorek/AutoGraphForge",
+  "commit": "4d1a8afc99447cacd2328cca20e47b6493e8dbc5",
+  "file": "results/audit_top_normalised.json",
+  "entries": [
+    {
+      "statement": "((nontrivial) ∧ (connected)) ⇒ burning_number ≤ (slater + 1)",
+      "classes": [
+        "connected",
+        "nontrivial"
+      ],
+      "touch_generation": 2860,
+      "touch_stored": 2409,
+      "support_generation": 4462,
+      "support_corpus": 278835,
+      "known_as": null,
+      "subsumed_by": null,
+      "restatement_of": null,
+      "decorative": false,
+      "lifts_to": [
+        "connected"
+      ],
+      "bucket": "promising:class",
+      "rank_all": 16,
+      "rank_novel": 4
+    },
+    {
+      "statement": "((nontrivial) ∧ (connected)) ⇒ (burning_number + -1) ≤ slater",
+      "classes": [
+        "connected",
+        "nontrivial"
+      ],
+      "touch_generation": 2860,
+      "touch_stored": 2204,
+      "support_generation": 4462,
+      "support_corpus": 278835,
+      "known_as": null,
+      "subsumed_by": "((nontrivial) ∧ (connected)) ⇒ burning_number ≤ (slater + 1)",
+      "restatement_of": "((nontrivial) ∧ (connected)) ⇒ burning_number ≤ (slater + 1)",
+      "decorative": false,
+      "lifts_to": [
+        "connected"
+      ],
+      "bucket": "trivial:subsumed",
+      "rank_all": 17,
+      "rank_novel": 5
+    }
+  ]
+}
